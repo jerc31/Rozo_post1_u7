@@ -11,7 +11,7 @@ import androidx.core.content.ContextCompat
 
 class PermissionManager(private val activity: ComponentActivity) {
 
-    // Se usa la Activity Result API para solicitar el permiso
+    // Se usa la Activity Result API para solicitar permiso
     private val requestPermissionLauncher = activity.registerForActivityResult(
         ActivityResultContracts.RequestPermission()
     ) { isGranted: Boolean ->
