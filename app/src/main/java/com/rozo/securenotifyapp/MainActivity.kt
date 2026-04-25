@@ -38,7 +38,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupListeners() {
-        // Solicitud de permiso mediante el PermissionManager
+        // Solicitud del permiso mediante el PermissionManager
         binding.btnRequestPermission.setOnClickListener {
             permissionManager.checkAndRequestPermission()
         }
